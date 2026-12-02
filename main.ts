@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const entry =
-  "Sorry, I overslept too—your snooze button has been training me for months.";
+  "Sorry, I overslept too—you've been hitting snooze on both of us for months.";
 
 if (entry.length < 1 || entry.length > 100 || entry.includes("\n")) {
   throw new Error(`Entry must be one line of 1-100 characters, got ${entry.length}.`);
